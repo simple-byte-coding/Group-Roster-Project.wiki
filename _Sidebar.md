@@ -1,7 +1,0 @@
-- [[Home]]
-- [[Getting Started]]
-- [[Design]]
-- [[Architecture]]
-  - [[Components]]
-- [[Infrastructure]]
-- [[Operations]]
